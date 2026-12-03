@@ -1,0 +1,8 @@
+#!/bin/bash
+
+echo "I am a devops engineer earning 20lpa "
+echo "I am financially independant"
+echo " i have the prettiest girlfriend"
+echo " I know ill be the richest in my group"
+echo "hey universe plz help me with everything i want to achieve"
+
